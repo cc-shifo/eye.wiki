@@ -13,7 +13,7 @@
 
 关键代码如下：
 
-TileOverlay scopeTileOverlay;
+`TileOverlay scopeTileOverlay;
 int titleSize=256;
 double initialResolution=156543.03392804062;//2*Math.PI*6378137/titleSize;//
 double  originShift=20037508.342789244;//2*Math.PI*6378137/2.0;// 
@@ -140,3 +140,4 @@ protected void addScope(){
         .diskCacheSize(100));
     }
 }
+`
